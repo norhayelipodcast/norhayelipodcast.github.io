@@ -60,6 +60,7 @@
 Nor Hayeli is the first beauty industry podcast in Armenia. An original podcast by hairstylist Mariam Gharibyan about beauty professionals — honest conversations about their path, challenges and successes.
 
 ## Episodes
+- EP1: Mariam introduces the podcast and talks about a woman's real path. — https://norhayelipodcast.github.io/episodes/ep1.html — YouTube: https://www.youtube.com/watch?v=9k39qkdwJac
 - EP2: hairstylist Ella Ghazaryan, founder of Ghazaryants Beauty Art. — https://norhayelipodcast.github.io/episodes/ep2.html — YouTube: https://www.youtube.com/watch?v=BMFhvFwlZ9Y
 - EP3: hairstylist Silvi Arshakyan, owner of Beauty Salon SilviE. — https://norhayelipodcast.github.io/episodes/ep3.html — YouTube: https://www.youtube.com/watch?v=VxWi_43av-I
 - EP4: barber Aram Avetisyan. — https://norhayelipodcast.github.io/episodes/ep4.html — YouTube: https://www.youtube.com/watch?v=n77SU6C9WcA
