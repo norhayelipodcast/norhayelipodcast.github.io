@@ -71,3 +71,9 @@ Nor Hayeli is the first beauty industry podcast in Armenia. An original podcast 
 - EP10: psychotherapist and art therapist Naira Vanyan. — https://norhayelipodcast.github.io/episodes/ep10.html — YouTube: https://www.youtube.com/watch?v=nNN32HgEtp0
 - EP11: colorist and hair color educator Hasmik (Hasik) Sargsyan. — https://norhayelipodcast.github.io/episodes/ep11.html — YouTube: https://www.youtube.com/watch?v=hisJ3eM7Ocw
 - EP12: etiquette and protocol consultant Hasmik Khachatryan. — https://norhayelipodcast.github.io/episodes/ep12.html — YouTube: https://www.youtube.com/watch?v=HJORYjuZWXY
+
+## Brand pages
+- NOR HAYELI home: https://norhayelipodcast.github.io/
+- NOR HAYELI BEAUTY (services, prices, portfolio): https://norhayelipodcast.github.io/beauty/
+- About Mariam Gharibyan: https://norhayelipodcast.github.io/mariam/
+- Podcast episodes: https://norhayelipodcast.github.io/episodes/
