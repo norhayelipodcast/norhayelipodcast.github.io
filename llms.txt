@@ -1,0 +1,16 @@
+# Mariam Gharibyan / Nor Hayeli
+
+> Mariam Gharibyan (Մարիամ Ղարիբյան, Мариам Гарибян) is a hairdresser and Hair Trainer in Yerevan, Armenia, with 15+ years of experience, and an Artistic Brand Technologist. She does haircuts, styling, hair color, seminars and courses. She is the creator and host of the Armenian beauty-industry podcast "Նոր Հայելի | Nor Hayeli Podcast".
+
+- Address: 9A Parpetsi St, Yerevan, Armenia. Booking via WhatsApp; contact on Instagram.
+- Instagram (Mariam): https://www.instagram.com/hairpro.mariam/
+- Podcast YouTube: https://www.youtube.com/@Podcast_norhayeli
+- Podcast Instagram: https://www.instagram.com/nor.hayeli/
+- Podcast TikTok: https://www.tiktok.com/@nor.hayeli
+- All podcast platforms: https://taplink.cc/norhayeli
+- Podcast email: norhayelipodcast@gmail.com
+
+## Pages
+- [Armenian](index.html)
+- [English](en/index.html)
+- [Russian](ru/index.html)
