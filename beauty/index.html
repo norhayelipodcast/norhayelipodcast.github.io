@@ -102,18 +102,21 @@
 <body class="t-beauty">
 <header class="nh-head"><div class="bar">
 <a class="nh-logo" href="../"><img src="../img/logo-gold.png" alt="Նոր Հայելի լոգո"><span>NOR HAYELI</span></a>
-<nav class="nh-nav"><a href="../mariam/">Մարիամ Ղարիբյան</a><a class="on" href="./">Beauty</a><a href="../episodes/">Podcast</a><a href="../mariam/#mariam">Academy</a><a href="#contact">Կապ</a></nav>
+<nav class="nh-nav"><a href="../mariam/">Մարիամ Ղարիբյան</a><a class="on" href="./">Beauty</a><a href="../podcast/">Podcast</a><a href="../mariam/#mariam">Academy</a><a href="#contact">Կապ</a></nav>
 <div class="nh-lang"><a class="on" href="./">ՀԱՅ</a><a href="../en/">EN</a><a href="../ru/">RU</a></div>
 </div></header>
 
 <style>
-.bhero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center;padding:56px 20px 64px}
+.bhero{background:linear-gradient(90deg,rgba(255,250,242,.35),rgba(255,250,242,0) 40%,rgba(120,95,70,.06)),repeating-linear-gradient(90deg,#ebdecf 0,#e8dacb 8px,#e1d1c0 16px,#e6d7c6 22px,#ebdecf 30px)}
+.bhero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:end;padding:48px 20px 0}
 .bhero .lead{font-family:var(--f-head);font-size:clamp(20px,2.6vw,28px);line-height:1.4;margin:0}
 .bhero .who{margin:18px 0 0;color:var(--soft);font-size:17px}
 .bhero .wa{margin-top:24px;color:var(--nh-green)}
-.bhero .btns{margin-top:14px}
+.bhero .btns{margin-top:14px;padding-bottom:56px}
 .bhero figure{margin:0;position:relative}
-.bhero figure img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;border-radius:4px;box-shadow:0 40px 70px -40px rgba(24,32,27,.6)}
+.bhero figure img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;
+ -webkit-mask-image:linear-gradient(to right,transparent 0,#000 18%,#000 85%,transparent 100%),linear-gradient(to bottom,transparent 0,#000 8%);-webkit-mask-composite:source-in;
+ mask-image:linear-gradient(to right,transparent 0,#000 18%,#000 85%,transparent 100%),linear-gradient(to bottom,transparent 0,#000 8%);mask-composite:intersect}
 .bhero figcaption{position:absolute;left:14px;bottom:14px;background:rgba(24,32,27,.8);color:var(--nh-ivory);font-size:12px;padding:4px 10px;border-radius:20px}
 @media(max-width:860px){.bhero .in{grid-template-columns:1fr;padding-top:28px}.bhero figure{order:-1}.bhero figure img{aspect-ratio:4/4}}
 </style>
