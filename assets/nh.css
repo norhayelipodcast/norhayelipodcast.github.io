@@ -1,0 +1,54 @@
+/* NOR HAYELI — shared design tokens and components */
+:root{
+  /* three main colours */
+  --nh-champagne:#EFE3CF; --nh-yellow:#F3E3A6; --nh-green:#18201B;
+  /* supporting */
+  --nh-green-deep:#111712; --nh-green-panel:#222C26;
+  --nh-gold:#C9A45C; --nh-gold-light:#E3C98A; --nh-gold-deep:#9E7C36;
+  --nh-ivory:#F3EDE2; --nh-milk:#FAF6EF; --nh-line:#E2D5BE; --nh-muted:#5E5648;
+  /* type */
+  --f-brand:"Cormorant Garamond","Noto Serif Armenian",Georgia,serif;
+  --f-head:"Noto Serif Armenian","Cormorant Garamond",Georgia,serif;
+  --f-body:"Noto Sans Armenian",system-ui,sans-serif;
+}
+/* section themes: same colours, different priority */
+.t-podcast{--bg:var(--nh-green);--bg2:var(--nh-green-deep);--ink:var(--nh-ivory);--accent:var(--nh-gold-light);--soft:rgba(243,237,226,.75)}
+.t-beauty{--bg:var(--nh-champagne);--bg2:var(--nh-milk);--ink:var(--nh-green);--accent:var(--nh-gold-deep);--soft:var(--nh-muted)}
+.t-academy{--bg:var(--nh-yellow);--bg2:#FBF6E6;--ink:var(--nh-green);--accent:var(--nh-gold-deep);--soft:var(--nh-muted)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;font:16px/1.6 var(--f-body);overflow-x:clip;background:var(--bg,var(--nh-green-deep));color:var(--ink,var(--nh-ivory))}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:1200px;margin:auto;padding:0 20px}
+.note{background:var(--nh-gold);color:var(--nh-green-deep);text-align:center;font-size:13px;padding:6px 12px;margin:0}
+/* header (same on every page) */
+.nh-head{position:sticky;top:0;z-index:5;background:rgba(17,23,18,.94);backdrop-filter:blur(8px);border-bottom:1px solid rgba(201,164,92,.25);color:var(--nh-ivory)}
+.nh-head .bar{max-width:1200px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 20px}
+.nh-logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.nh-logo img{width:30px;height:30px;object-fit:contain}
+.nh-logo span{font-family:var(--f-brand);letter-spacing:.32em;font-size:18px;color:var(--nh-gold-light)}
+.nh-nav{display:flex;gap:22px;font-size:14px;overflow-x:auto;white-space:nowrap}
+.nh-nav a{text-decoration:none;color:rgba(243,237,226,.75)}.nh-nav a:hover,.nh-nav a.on{color:var(--nh-gold-light)}
+.nh-lang{display:flex;gap:4px;font-size:13px}.nh-lang a{padding:4px 10px;border:1px solid rgba(201,164,92,.35);border-radius:20px;text-decoration:none}
+.nh-lang a.on{background:var(--nh-gold);color:var(--nh-green-deep);border-color:var(--nh-gold)}
+@media(max-width:860px){.nh-nav{display:none}}
+/* buttons */
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 22px;border-radius:40px;text-decoration:none;font-weight:600;font-size:15px;transition:background .2s,color .2s,transform .2s}
+.btn:hover{transform:translateY(-1px)}
+.btn.gold{background:var(--nh-gold);color:var(--nh-green-deep)}.btn.gold:hover{background:var(--nh-gold-light)}
+.btn.green{background:var(--nh-green);color:var(--nh-ivory)}
+.btn.line{border:1px solid currentColor}
+.wa{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-size:20px;font-weight:600}
+.wa svg{color:#25D366;flex:none}
+/* type */
+.label{font-family:var(--f-brand);letter-spacing:.3em;font-size:13px;font-weight:600;color:var(--accent)}
+.h1{font-family:var(--f-brand);font-weight:500;letter-spacing:.12em;line-height:1.02;font-size:clamp(42px,7vw,84px);margin:8px 0 0}
+.h2{font-family:var(--f-head);font-weight:500;font-size:clamp(28px,4vw,40px);line-height:1.15;margin:0 0 8px}
+.rule{width:80px;height:1px;background:var(--nh-gold);margin:22px 0}
+.soft{color:var(--soft)}
+/* footer */
+.nh-foot{background:var(--nh-green-deep);color:rgba(243,237,226,.6);text-align:center;padding:30px 20px;font-size:14px;letter-spacing:.2em;font-family:var(--f-brand)}
+.h1.hy{font-family:var(--f-head);letter-spacing:.01em;font-size:clamp(38px,5.4vw,64px)}
