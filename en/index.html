@@ -3,18 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mariam Gharibyan — Hairdresser & Hair Trainer | Nor Hayeli Podcast</title>
-<meta name="claude:search" content="Personal website of a hairdresser and hair trainer in Yerevan: her portrait, career path, services with work photos, her beauty podcast, a support section with a QR code and contacts. Light cream page with deep green, gold and burgundy accents and an Armenian, English and Russian language switch.">
-<meta name="description" content="Nor Hayeli is the first beauty industry podcast in Armenia. An original podcast by hairstylist Mariam Gharibyan about beauty professionals — honest conversations about their path, challenges and successes.">
+<title>NOR HAYELI — Mariam Gharibyan · Beauty · Podcast · Academy</title>
+<meta name="description" content="NOR HAYELI — the brand of Yerevan hairstylist Mariam Gharibyan: Beauty services, Nor Hayeli, the first beauty-industry podcast in Armenia, and Academy seminars.">
 <meta name="robots" content="index, follow">
-<meta property="og:title" content="Mariam Gharibyan — Hairdresser & Hair Trainer | Nor Hayeli Podcast">
-<meta property="og:description" content="Nor Hayeli is the first beauty industry podcast in Armenia. An original podcast by hairstylist Mariam Gharibyan about beauty professionals — honest conversations about their path, challenges and successes.">
-<meta property="og:type" content="profile">
-<meta property="og:image" content="https://norhayelipodcast.github.io/img/mariam.jpg">
+<link rel="canonical" href="https://norhayelipodcast.github.io/en/">
 <link rel="alternate" hreflang="hy" href="https://norhayelipodcast.github.io/"><link rel="alternate" hreflang="en" href="https://norhayelipodcast.github.io/en/"><link rel="alternate" hreflang="ru" href="https://norhayelipodcast.github.io/ru/">
-<link rel="icon" href="../img/logo-gold.png">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Armenian:wght@400;600&family=Noto+Serif+Armenian:wght@400;500;600&display=swap" rel="stylesheet">
+<meta property="og:image" content="https://norhayelipodcast.github.io/img/mariam.jpg">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -24,7 +18,7 @@
    "@id": "#mariam",
    "name": "Mariam Gharibyan",
    "alternateName": [
-    "Մարիամ Ղարիբյան",
+    "Mariam Gharibyan",
     "Мариам Гарибян"
    ],
    "jobTitle": [
@@ -70,11 +64,11 @@
   {
    "@type": "PodcastSeries",
    "@id": "#norhayeli",
-   "name": "Նոր Հայելի | Nor Hayeli Podcast",
+   "name": "Nor Hayeli | Nor Hayeli Podcast",
    "slogan": "Armenia's first beauty podcast",
    "alternateName": [
     "Nor Hayeli",
-    "Նոր Հայելի"
+    "Nor Hayeli"
    ],
    "description": "Nor Hayeli is the first beauty industry podcast in Armenia. An original podcast by hairstylist Mariam Gharibyan about beauty professionals — honest conversations about their path, challenges and successes.",
    "inLanguage": "hy",
@@ -100,209 +94,130 @@
  ]
 }
 </script>
+<link rel="icon" href="../img/logo-gold.png">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Noto+Sans+Armenian:wght@300;400;600&family=Noto+Serif+Armenian:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--cream:#f7f2e8;--paper:#fffdf8;--green:#123a2c;--green2:#1d4d3b;--gold:#b8923f;--gold2:#e3c98a;--wine:#5c1428;--ink:#1d1d1b;--muted:#5f5a50;--line:#e6dcc8}
-*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:110px}
-body{margin:0;background:var(--cream);color:var(--ink);font:17px/1.65 "Noto Sans Armenian","Noto Sans",system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Noto Serif Armenian","Noto Serif",Georgia,serif;font-weight:500;line-height:1.1}
-a{color:var(--green2)}img{max-width:100%;display:block}
-@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+/* ===== Design tokens ===== */
+:root{
+  /* Brand core (studio) */
+  --nh-studio:#18201B; --nh-studio-deep:#111712; --nh-studio-panel:#222C26;
+  --nh-gold:#C9A45C; --nh-gold-light:#E3C98A; --nh-gold-deep:#9E7C36;
+  --nh-ivory:#F3EDE2; --nh-burgundy:#5C1428;
+  /* Beauty */
+  --beauty-champagne:#EFE3CF; --beauty-beige:#D9C3A5; --beauty-milk:#FAF6EF; --beauty-gold:#C8A96A; --beauty-ink:#3A2F25;
+  /* Academy */
+  --academy-yellow:#F3E3A6; --academy-honey:#E8CB7A; --academy-cream:#FBF6E6; --academy-gold:#9E7C36; --academy-ink:#3A3220;
+  /* Type */
+  --f-brand:"Cormorant Garamond","Noto Serif Armenian",Georgia,serif;
+  --f-head:"Noto Serif Armenian","Cormorant Garamond",Georgia,serif;
+  --f-body:"Noto Sans Armenian",system-ui,sans-serif;
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--nh-studio-deep);color:var(--nh-ivory);font:16px/1.6 var(--f-body);overflow-x:clip}
+a{color:inherit}
+img{display:block;max-width:100%}
+.note{background:var(--nh-gold);color:var(--nh-studio-deep);text-align:center;font-size:13px;padding:6px 12px}
 </style>
 </head>
 <body>
-<style>
-header{position:sticky;top:0;z-index:9;background:rgba(247,242,232,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-.bar{max-width:1180px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 18px}
-.brand{display:flex;align-items:center;gap:10px;color:var(--green);text-decoration:none;font-family:"Noto Serif Armenian",serif;font-size:19px}
-.brand img{width:34px;height:34px;object-fit:contain}
-.langs{display:flex;gap:4px}.langs a{padding:5px 11px;border:1px solid var(--line);border-radius:20px;text-decoration:none;color:var(--muted);font-size:14px}
-.langs a.on{background:var(--green);color:var(--cream);border-color:var(--green)}
-nav{max-width:1180px;margin:auto;display:flex;gap:18px;overflow-x:auto;padding:0 18px 10px;font-size:15px;white-space:nowrap}
-nav a{color:var(--muted);text-decoration:none}nav a:hover{color:var(--wine)}
-</style>
-<header>
-<div class="bar"><a class="brand" href="#top"><img src="../img/logo-gold.png" alt="Նոր Հայելի">Mariam Gharibyan</a><div class="langs"><a href="../" hreflang="hy">ՀԱՅ</a><a href="../en/" hreflang="en" class=on>EN</a><a href="../ru/" hreflang="ru">RU</a></div></div>
-<nav><a href="#mariam">Mariam Gharibyan</a><a href="#services">Services</a><a href="#podcast">Nor Hayeli</a><a href="#episodes">Episodes</a><a href="#cooperation">Cooperation</a><a href="#contact">Contact</a><a href="#support">Support</a></nav>
-</header>
-<main id="top">
-<style>
-.hero{max-width:1180px;margin:auto;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:44px;align-items:center;padding:48px 18px 56px}
-.kicker{color:var(--gold);font-size:15px;margin:0}
-.hero h1{font-size:clamp(40px,6.5vw,72px);color:var(--green);margin:12px 0 18px}
-.lead{font-size:clamp(19px,2.2vw,24px);line-height:1.5;color:var(--muted);max-width:560px}
-.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
-.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:30px;text-decoration:none;font-weight:600;font-size:16px}
-.btn.g{background:var(--green);color:var(--cream)}.btn.o{border:1.5px solid var(--green);color:var(--green)}.btn.w{background:var(--wine);color:#fff}
-.portrait{position:relative}
-.portrait img{width:auto;max-width:100%;max-height:78vh;margin:0 auto;border-radius:18px;box-shadow:0 30px 60px -30px rgba(18,58,44,.55)}
 
-@media(max-width:820px){.hero{grid-template-columns:1fr;padding-top:24px;gap:24px}.portrait{margin:0 auto;order:-1}.portrait img{max-height:62vh}}
+<style>
+header{position:sticky;top:0;z-index:5;background:rgba(17,23,18,.92);backdrop-filter:blur(8px);border-bottom:1px solid rgba(201,164,92,.25)}
+.bar{max-width:1200px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 20px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo img{width:30px;height:30px;object-fit:contain}
+.logo span{font-family:var(--f-brand);letter-spacing:.32em;font-size:18px;color:var(--nh-gold-light)}
+nav{display:flex;gap:22px;font-size:14px;overflow-x:auto;white-space:nowrap}
+nav a{text-decoration:none;color:rgba(243,237,226,.75)}nav a:hover{color:var(--nh-gold-light)}
+.lang{display:flex;gap:4px;font-size:13px}.lang a{padding:4px 10px;border:1px solid rgba(201,164,92,.35);border-radius:20px;text-decoration:none}
+.lang a.on{background:var(--nh-gold);color:var(--nh-studio-deep);border-color:var(--nh-gold)}
+@media(max-width:860px){nav{display:none}}
 </style>
-<section class="hero">
+<header><div class="bar">
+<a class="logo" href="./"><img src="../img/logo-gold.png" alt="Nor Hayeli logo"><span>NOR HAYELI</span></a>
+<nav><a href="mariam/">Mariam Gharibyan</a><a href="beauty/">Beauty</a><a href="podcast/">Podcast</a><a href="#academy">Academy</a><a href="#contact">Contact</a></nav>
+<div class="lang"><a href="../" hreflang="hy">ՀԱՅ</a><a class="on" href="../en/" hreflang="en">EN</a><a href="../ru/" hreflang="ru">RU</a></div>
+</div></header>
+
+<style>
+.hero{position:relative;background:#101c16;overflow:hidden}
+.hero .in{max-width:1200px;margin:auto;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);align-items:center;gap:20px;padding:40px 20px 0}
+.brand{font-family:var(--f-brand);font-weight:500;letter-spacing:.18em;font-size:clamp(46px,8vw,96px);line-height:1;color:var(--nh-gold-light);margin:0}
+.rule{width:90px;height:1px;background:var(--nh-gold);margin:26px 0}
+.tag{font-family:var(--f-head);font-size:clamp(22px,3vw,32px);line-height:1.35;margin:0}
+.name{font-family:var(--f-head);font-weight:500;color:var(--nh-gold-light);font-size:clamp(30px,4.4vw,46px);line-height:1.15;margin:30px 0 0;letter-spacing:.02em}
+.founder{margin:8px 0 0;color:rgba(243,237,226,.8);font-size:18px}
+.founder b{color:var(--nh-ivory);font-weight:600}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.wa{display:inline-flex;align-items:center;gap:10px;margin-top:26px;text-decoration:none;color:var(--nh-gold-light);font-size:20px;font-weight:600;letter-spacing:.02em}
+.wa svg{color:#25D366;flex:none}.wa:hover span{text-decoration:underline}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:40px;text-decoration:none;font-weight:600;font-size:15px;transition:background .2s,color .2s}
+.btn.gold{background:var(--nh-gold);color:var(--nh-studio-deep)}.btn.gold:hover{background:var(--nh-gold-light)}
+.btn.line{border:1px solid var(--nh-gold);color:var(--nh-gold-light)}
+.photo img{width:100%;max-height:86vh;object-fit:cover;object-position:50% 20%;
+ -webkit-mask-image:linear-gradient(to right,transparent 0,#000 22%,#000 88%,transparent 100%),linear-gradient(to bottom,transparent 0,#000 10%,#000 80%,transparent 100%);
+ -webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent 0,#000 22%,#000 88%,transparent 100%),linear-gradient(to bottom,transparent 0,#000 10%,#000 80%,transparent 100%);mask-composite:intersect}
+@media(max-width:860px){.hero .in{grid-template-columns:1fr;padding:20px 20px 40px}.photo{order:-1}.photo img{max-height:62vh;margin:0 auto}}
+</style>
+<section class="hero"><div class="in">
 <div>
-<h1>Mariam Gharibyan</h1>
-<p class="lead">Hairdresser, Hair Trainer in Yerevan<br>Creator of the Nor Hayeli podcast</p>
-<div class="btns"><a class="btn g" href="https://wa.me/37441299993">WhatsApp · +374 41 29 99 93</a><a class="btn o" href="tel:+37441299993">Call · +374 41 29 99 93</a></div>
+<h1 class="brand">NOR HAYELI</h1>
+<div class="rule"></div>
+<p class="tag">A new look. A new feeling. A new you.</p>
+<p class="name">Mariam Gharibyan</p>
+<p class="founder">Hairstylist, founder of the Nor Hayeli podcast</p>
+<a class="wa" href="https://wa.me/37441299993" aria-label="WhatsApp +374 41 29 99 93"><svg viewBox="0 0 32 32" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.2.6 4.4 1.7 6.3L3.2 29l7.3-1.9c1.8 1 3.9 1.5 5.9 1.5 7 0 12.7-5.6 12.7-12.6S23 3 16 3zm0 23.2c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-4.3 1.1 1.2-4.2-.3-.4c-1.1-1.7-1.7-3.6-1.7-5.6C5.1 9.8 10 5 16 5s10.9 4.8 10.9 10.6S22 26.2 16 26.2zm6-7.9c-.3-.2-1.9-1-2.2-1.1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.3-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.7 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg><span>+374 41 29 99 93</span></a>
+<div class="cta"><a class="btn gold" href="https://www.instagram.com/hairpro.mariam/">Instagram · @hairpro.mariam</a><a class="btn line" href="https://www.youtube.com/@Podcast_norhayeli">Watch the podcast</a></div>
 </div>
-<div class="portrait"><img src="../img/mariam.jpg" alt="Mariam Gharibyan" width="900" height="1374"></div>
+<div class="photo"><img src="../img/mariam-hero.jpg" alt="Mariam Gharibyan in the Nor Hayeli podcast studio"></div>
+</div></section>
+
+<style>
+.dirs{background:var(--nh-studio-deep);padding:72px 20px}
+.dirs h2{font-family:var(--f-head);font-weight:500;text-align:center;font-size:clamp(28px,4vw,40px);margin:0 0 8px}
+.dirs .sub{text-align:center;color:rgba(243,237,226,.7);margin:0 0 40px}
+.grid{max-width:1200px;margin:auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.dir{border-radius:6px;overflow:hidden;display:flex;flex-direction:column;text-decoration:none;transition:transform .3s}
+.dir:hover{transform:translateY(-4px)}
+.dir img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.dir .tx{padding:22px 22px 26px;flex:1}
+.dir small{letter-spacing:.3em;font-size:12px;font-family:var(--f-brand);font-weight:600}
+.dir h3{font-family:var(--f-head);font-weight:500;font-size:26px;margin:6px 0 8px}
+.dir p{margin:0;font-size:15px;line-height:1.5}
+.d-beauty{background:var(--beauty-champagne);color:var(--nh-studio)}.d-beauty small{color:var(--nh-studio);opacity:.75}
+.d-podcast{background:var(--nh-studio-panel);color:var(--nh-ivory);border:1px solid rgba(201,164,92,.3)}.d-podcast small{color:var(--nh-gold-light)}
+.d-academy{background:var(--academy-yellow);color:var(--nh-studio)}.d-academy small{color:var(--nh-studio);opacity:.75}
+.ph{aspect-ratio:4/5;display:grid;place-items:center;text-align:center;padding:24px;background:var(--academy-cream);color:var(--academy-gold);font-size:14px;border-bottom:1px solid var(--academy-honey)}
+.ph b{display:block;font-family:var(--f-brand);font-size:42px;letter-spacing:.2em;color:var(--academy-ink);font-weight:500;margin-bottom:10px}
+@media(max-width:860px){.grid{grid-template-columns:1fr}.dir img,.ph{aspect-ratio:16/11}}
+</style>
+<section class="dirs">
+<h2>Three directions, one brand</h2>
+<p class="sub">Beauty, professional growth, self-discovery and human stories</p>
+<div class="grid">
+<a class="dir d-beauty" id="beauty" href="beauty/"><img src="../img/mariam-beauty.jpg" alt="Hairstylist Mariam Gharibyan with scissors and a hair dryer" style="object-position:50% 15%"><div class="tx"><small>NOR HAYELI BEAUTY</small><h3>Services</h3><p>Haircuts, styling, color and care, with prices and photos of my work.</p></div></a>
+<a class="dir d-podcast" id="podcast" href="podcast/"><img src="../img/mariam-podcast.jpg" alt="Mariam Gharibyan in the Nor Hayeli podcast studio" style="object-position:50% 0%"><div class="tx"><small>NOR HAYELI PODCAST</small><h3>Podcast</h3><p>The first beauty-industry podcast in Armenia: 12 episodes, guests and honest conversations.</p></div></a>
+<a class="dir d-academy" id="academy" href="mariam/#mariam"><img src="../img/mariam-academy.jpg" alt="Mariam Gharibyan — NOR HAYELI ACADEMY" style="object-position:50% 0%"><div class="tx"><small>NOR HAYELI ACADEMY</small><h3>Education</h3><p>Seminars on coloring, cutting and styling for professionals.</p></div></a>
+</div>
 </section>
 
 <style>
-.band{padding:72px 18px}.wrap{max-width:1180px;margin:auto}
-.band h2{font-size:clamp(32px,4.8vw,50px);color:var(--green);margin:0 0 8px}
-.sub{color:var(--gold);margin:0 0 26px;font-size:18px}
-.paper{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px}
-@media(max-width:820px){.about{grid-template-columns:1fr;gap:20px}}
-ol.steps{list-style:none;padding:0;margin:0;counter-reset:s}
-ol.steps li{position:relative;padding:0 0 22px 46px;border-left:1.5px solid var(--gold2);margin-left:14px}
-ol.steps li:last-child{border-color:transparent}
-ol.steps li:before{counter-increment:s;content:counter(s);position:absolute;left:-15px;top:-2px;width:30px;height:30px;border-radius:50%;background:var(--green);color:var(--gold2);display:grid;place-items:center;font-size:14px}
-ol.steps b{display:block;color:var(--wine);font-weight:600}ol.steps span{color:var(--muted)}
-ol.steps li.hl b,ol.steps li.hl span{display:block;background:var(--green);color:var(--cream);padding:0 20px}
-ol.steps li.hl b{color:var(--gold2);font-size:19px;padding-top:16px;border-radius:14px 14px 0 0}
-ol.steps li.hl span{padding-bottom:16px;border-radius:0 0 14px 14px}ol.steps li.hl a{color:var(--gold2)}
-ol.steps li.hl:before{background:var(--gold);color:var(--green)}
+.contact{background:var(--nh-green);color:var(--nh-ivory);padding:72px 0}
+.contact .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:26px}
+.contact small{display:block;font-family:var(--f-brand);letter-spacing:.25em;font-size:12px;font-weight:600;color:var(--nh-gold-light);margin-bottom:6px}
+.contact a{color:var(--nh-ivory)}.contact p{margin:0 0 6px}
+.contact .h2{color:var(--nh-gold-light)}
+@media(max-width:760px){.contact .grid{grid-template-columns:1fr}}
 </style>
-<section class="band paper" id="mariam"><div class="wrap">
-<h2>Mariam Gharibyan</h2>
-<p class="sub">About me and my professional path</p>
-<div class="about">
-<div><p>Since childhood I dreamed of becoming a hairdresser, and I have devoted my life to this profession. My clients come for a beautiful hairstyle — and leave with confidence and a great mood. In front of my Nor Hayeli (“New Mirror”), you will see yourself anew.</p><p>I have worked as a hairdresser since 2010. Today I am a Hair Trainer and an Artistique Professional brand technologist, working in Yerevan at 9A Parpetsi Street.</p></div>
-<div><h3 style="color:var(--green);font-size:24px;margin:0 0 18px">Professional path</h3><ol class="steps"><li><b>2010 · The beginning</b><span>Started my professional path as a hairdresser.</span></li><li><b>Training in Armenia</b><span>Completed many trainings with well-known specialists.</span></li><li><b>Schwarzkopf Professional</b><span>Took part in many Schwarzkopf trainings and seminars that helped me master hair coloring.</span></li><li><b>Trainer · Schwarzkopf Professional Armenia</b><span>Collaborated with <a href="https://www.instagram.com/schwarzkopfpro.armenia/">Schwarzkopf Professional Armenia</a> as a trainer.</span></li><li><b>Georgia</b><span>Attended a haircutting seminar, and later led my own seminar in Georgia.</span></li><li><b>Dubai</b><span>Completed a hair coloring training in Dubai.</span></li><li><b>Kazakhstan</b><span>Completed a training on how to lead and run seminars effectively.</span></li><li class=hl><b>Today · Express Chic</b><span>Hairdresser at the <a href="https://www.instagram.com/express_chic/">Express Chic</a> salon (9A Parpetsi St).</span></li><li class=hl><b>Today · Artistique Professional</b><span><a href="https://www.instagram.com/artistique_armenia/">Artistique Professional</a> brand technologist. I lead seminars for the brand and, by invitation, in salons on topics the professionals choose: coloring, cutting, styling.</span></li><li><b>Nor Hayeli</b><span>A beauty-industry podcast born from colleagues' stories.</span></li></ol></div>
-</div>
-</div></section>
-
-<style>
-.narrow{max-width:820px}.svcwrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:40px;align-items:start}@media(min-width:821px){.svcwrap figure{position:sticky;top:130px}}
-.svcwrap figure{margin:0}.mosaic{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);grid-template-rows:1fr 1fr;gap:10px;aspect-ratio:1/1.05}.mosaic img{width:100%;height:100%;object-fit:cover;border-radius:16px}.mosaic img:first-child{grid-row:span 2}
-.svcwrap figcaption{color:var(--muted);font-size:14px;margin-top:8px}
-.svcs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-.svc{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:20px}
-.svc h3{margin:0 0 6px;color:var(--green);font-size:22px}.svc p{margin:0;color:var(--muted)}
-.note{color:var(--muted);margin-top:14px}
-.pcat{margin-bottom:22px}.pcat h3{margin:0 0 8px;color:var(--wine);font-size:22px}
-ul.plist{list-style:none;margin:0;padding:0}
-ul.plist li{display:flex;align-items:baseline;gap:10px;padding:6px 0}
-ul.plist li span{flex:none;max-width:62%}ul.plist li i{flex:1;border-bottom:1px dotted #c9bda4;transform:translateY(-4px)}
-ul.plist li b{flex:none;font-weight:600;color:var(--green);white-space:nowrap}
-ul.plist li.grp{padding-bottom:0;color:var(--ink)}ul.plist li.sub{padding-left:18px;font-size:16px;color:var(--muted)}
-@media(max-width:820px){.svcwrap{grid-template-columns:1fr}.svcwrap figure{max-width:520px}}
-@media(max-width:480px){.svcs{grid-template-columns:1fr}}
-</style>
-<section class="band" id="services"><div class="wrap narrow">
-<h2>Services & prices</h2><div class="prices"><div class="pcat"><h3>Haircuts</h3><ul class="plist"><li><span>Women's haircut</span><i></i><b>5 000 ֏</b></li><li><span>Haircut + styling</span><i></i><b>8 000 ֏</b></li><li><span>Men's haircut</span><i></i><b>6 000 ֏</b></li><li><span>Beard shaping</span><i></i><b>2 000 ֏</b></li></ul></div><div class="pcat"><h3>Styling</h3><ul class="plist"><li><span>Blow-dry styling</span><i></i><b>3 000–6 000 ֏</b></li><li><span>Curls with curling iron</span><i></i><b>8 000–12 000 ֏</b></li><li><span>Evening hairstyle</span><i></i><b>15 000–20 000 ֏</b></li><li><span>Bridal hairstyle</span><i></i><b>35 000 ֏</b></li></ul></div><div class="pcat"><h3>Color</h3><ul class="plist"><li class="grp">Root color</li><li class="sub"><span>Artistique</span><i></i><b>7 000 ֏</b></li><li class="sub"><span>Davines</span><i></i><b>10 000 ֏</b></li><li class="sub"><span>Schwarzkopf</span><i></i><b>14 000 ֏</b></li><li><span>Full-length color</span><i></i><b>13 000–18 000 ֏</b></li><li><span>Highlights / Balayage / AirTouch</span><i></i><b>from 40 000 ֏</b></li></ul></div><div class="pcat"><h3>Care</h3><ul class="plist"><li><span>Restorative treatment</span><i></i><b>10 000 ֏</b></li></ul></div></div><p class="note">* Final price depends on hair length and thickness</p><p class="note">Address: 9A Parpetsi St, Yerevan. Booking via WhatsApp or phone: +374 41 29 99 93.</p>
-<div class="btns"><a class="btn g" href="https://wa.me/37441299993">WhatsApp · +374 41 29 99 93</a><a class="btn o" href="tel:+37441299993">Call · +374 41 29 99 93</a></div>
-</div></section>
-
-<style>
-.gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
-.gal img{width:100%;height:100%;aspect-ratio:3/4;object-fit:cover;border-radius:16px}
-.gal img:first-child{grid-row:span 2}
-@media(max-width:700px){.gal{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}}
-</style>
-<section class="band paper" id="works"><div class="wrap">
-<h2>My work</h2>
-<div class="gal"><img src="../img/work-4.jpg" alt="My work 4" loading="lazy" width="900" height="1200"><img src="../img/work-2.jpg" alt="My work 2" loading="lazy" width="900" height="1200"><img src="../img/work-5.jpg" alt="My work 5" loading="lazy" width="900" height="1200"><img src="../img/work-7.jpg" alt="My work 7" loading="lazy" width="900" height="1200"><img src="../img/work-6.jpg" alt="My work 6" loading="lazy" width="900" height="1200"><img src="../img/work-1.jpg" alt="My work 1" loading="lazy" width="900" height="1200"><img src="../img/work-3.jpg" alt="My work 3" loading="lazy" width="900" height="1200"></div>
-</div></section>
-
-<style>
-.green{background:var(--green);color:var(--cream)}
-.green h2{color:var(--gold2)}.green .sub{color:var(--gold2)}.green a{color:var(--gold2)}
-.banner{width:100%;border-radius:18px;margin:0 0 30px;aspect-ratio:16/7.75;object-fit:cover}
-.links{display:flex;flex-wrap:wrap;gap:10px}
-.links a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1px solid currentColor;border-radius:24px;text-decoration:none}
-.green p{max-width:760px}
-.first{display:inline-block;margin:0 0 14px;padding:8px 18px;border-radius:30px;background:var(--gold2);color:var(--green);font-weight:600;font-size:clamp(16px,2vw,20px)}
-.plats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;max-width:760px}
-.plats a{display:block;background:var(--wine);color:#fff;text-decoration:none;border-radius:14px;padding:14px 18px;border:1px solid rgba(227,201,138,.45);transition:transform .15s}
-.plats a:hover{transform:translateY(-2px)}
-.plats small{display:block;color:var(--gold2);font-size:13px}.plats b{font-size:20px;font-weight:600}
-@media(max-width:700px){.plats{gap:8px}.plats b{font-size:17px}}
-</style>
-<section class="band green" id="podcast"><div class="wrap">
-<img class="banner" src="../img/podcast-banner.jpg" alt="Նոր Հայելի | Nor Hayeli Podcast" loading="lazy" width="1600" height="775">
-<p class="first">★ Armenia's first beauty podcast</p>
-<h2>Nor Hayeli | Նոր Հայելի Podcast</h2>
-<p>Nor Hayeli is the first beauty industry podcast in Armenia. An original podcast by hairstylist Mariam Gharibyan about beauty professionals — honest conversations about their path, challenges and successes.</p>
-<h3 style="font-size:22px;margin:28px 0 14px">Listen and watch</h3>
-<div class="plats"><a href="https://www.youtube.com/@Podcast_norhayeli"><small>Watch</small><b>YouTube</b></a><a href="https://www.instagram.com/nor.hayeli/"><small>Follow</small><b>Instagram</b></a><a href="https://www.tiktok.com/@nor.hayeli"><small>Follow</small><b>TikTok</b></a><a href="https://www.facebook.com/135709786286498"><small>Follow</small><b>Facebook</b></a><a href="https://open.spotify.com/show/4D4m92q4H9029G3lNDysO1"><small>Listen</small><b>Spotify</b></a><a href="https://podcasts.apple.com/us/podcast/id6846352629"><small>Listen</small><b>Apple Podcasts</b></a><a href="https://music.amazon.com/podcasts/22f6d177-a148-4558-89b0-4e4e2591df58"><small>Listen</small><b>Amazon Music</b></a><a href="https://castbox.fm/channel/id7528706"><small>Listen</small><b>Castbox</b></a><a href="https://pca.st/0swkmzze"><small>Listen</small><b>Pocket Casts</b></a></div>
-</div></section>
-
-<style>
-ul.list{padding-left:20px;color:var(--muted)}ul.list li{margin:6px 0}
-.coop{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px}
-@media(max-width:820px){.coop{grid-template-columns:1fr}}
-.links.dark a{color:var(--green)}
-.coopw{background:var(--wine);color:#f7eadf}.coopw h2{color:var(--gold2)}
-.gcard{background:var(--green);border:1px solid rgba(227,201,138,.45);border-radius:18px;padding:22px 24px}
-.gcard h3,.coopw h3.ph{color:var(--gold2);font-size:22px;margin:0 0 12px}
-.coopw ul.list{color:#f1e7d8}.coopw .note{color:#f1e7d8}.coopw .note a{color:var(--gold2)}.bye{color:var(--gold2)}
-a.pt{display:block;text-decoration:none;color:var(--cream);background:var(--green);border:1px solid rgba(227,201,138,.45);border-radius:14px;padding:12px 16px;margin-bottom:10px}
-a.pt b{display:block;font-size:18px;color:var(--gold2)}a.pt small{color:#e6dccb;font-size:14px}
-.coopw .btn.g{background:var(--green);color:var(--cream);border:1px solid var(--gold2)}.coopw .btn.o{border-color:var(--gold2);color:var(--gold2)}
-#support{border-top:1px solid var(--gold2)}
-.callout{margin-top:32px;background:var(--gold2);color:var(--green);border-radius:20px;padding:26px 28px;box-shadow:0 20px 40px -24px rgba(0,0,0,.6)}
-.callout p{margin:0;font-family:"Noto Serif Armenian","Noto Serif",serif;font-size:clamp(20px,2.6vw,26px);line-height:1.35;font-weight:500}
-.callout .btns{margin-top:18px}.btn.cg{background:var(--green);color:var(--cream)}.btn.co{border:1.5px solid var(--green);color:var(--green)}
-</style>
-<style>
-.eps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
-a.ep{display:block;text-decoration:none;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:16px 18px;color:var(--ink)}
-a.ep:hover{border-color:var(--gold)}
-a.ep small{display:inline-block;background:var(--green);color:var(--gold2);border-radius:20px;padding:2px 10px;font-size:13px;margin-bottom:6px}
-a.ep b{display:block;font-size:19px;color:var(--green)}a.ep span{display:block;color:var(--muted);font-size:14px;line-height:1.4;margin-top:4px}
-@media(max-width:820px){.eps{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:480px){.eps{grid-template-columns:1fr}}
-</style>
-<section class="band" id="episodes"><div class="wrap">
-<h2>Episodes</h2>
-<div class="eps"><a class="ep" href="../en/episodes/ep2.html"><small>EP2</small><b>Ella Ghazaryan</b><span>Hairstylist, founder of Ghazaryants Beauty Art</span></a><a class="ep" href="../en/episodes/ep3.html"><small>EP3</small><b>Silvi Arshakyan</b><span>Hairstylist, owner of Beauty Salon SilviE</span></a><a class="ep" href="../en/episodes/ep4.html"><small>EP4</small><b>Aram Avetisyan</b><span>Barber</span></a><a class="ep" href="../en/episodes/ep5.html"><small>EP5</small><b>Karina Petrosyan</b><span>Nail artist, world champion (2021), international judge</span></a><a class="ep" href="../en/episodes/ep6.html"><small>EP6</small><b>Joe Ghazarian</b><span>Hairstylist, Schwarzkopf Professional trainer-technologist</span></a><a class="ep" href="../en/episodes/ep7.html"><small>EP7</small><b>Hasmik Mejlumyan</b><span>Doctor-cosmetologist</span></a><a class="ep" href="../en/episodes/ep8.html"><small>EP8</small><b>Koko Kalayjyan</b><span>Hairstylist, founder of Koko Kalayjyan Beauty & Care salons</span></a><a class="ep" href="../en/episodes/ep9.html"><small>EP9</small><b>Lilit Petrosyan</b><span>Doctor (pediatric ENT and aesthetic medicine)</span></a><a class="ep" href="../en/episodes/ep10.html"><small>EP10</small><b>Naira Vanyan</b><span>Psychotherapist and art therapist</span></a><a class="ep" href="../en/episodes/ep11.html"><small>EP11</small><b>Hasmik Sargsyan</b><span>Hair color technologist, colorist and educator</span></a><a class="ep" href="../en/episodes/ep12.html"><small>EP12</small><b>Hasmik Khachatryan</b><span>Etiquette and protocol consultant, management psychologist</span></a></div>
-<div class="btns"><a class="btn o" href="../en/episodes/">All episodes →</a></div>
-</div></section>
-
-<section class="band coopw" id="cooperation"><div class="wrap">
-<h2>Cooperation</h2>
-<div class="coop">
-<div class="gcard"><h3>Be a guest on the podcast</h3><p>We invite beauty professionals to share their story on Nor Hayeli.</p><ul class="list"><li>Filmed at VT Studio (4 Arshakunyats Ave, Mamul building), Yerevan</li><li>About 1 hour</li><li>Date and questions agreed in advance</li><li>Fee: 70,000 AMD (instead of 100,000)</li><li>Gift from Best Friends Tour: a 2-day tour package</li></ul><p class="bye">We look forward to welcoming you on Nor Hayeli 🤍</p></div>
-<div><h3 class="ph">Partners</h3><div><a class="pt" href="https://www.instagram.com/best_friends_tour/"><b>Best Friends Tour</b><small>Sponsor | Tours in Armenia and abroad</small></a><a class="pt" href="https://www.instagram.com/vtstudio.am/"><b>VT Studio</b><small>Podcast studio | Photo & Video Studio</small></a><a class="pt" href="https://www.instagram.com/gal_armenia/"><b>ԳԱԼ</b><small>National Beauty League</small></a></div></div>
-</div>
-<div class="callout"><p>For sponsorship, cooperation or to be a guest, message on WhatsApp, call, or write by email.</p>
-<div class="btns"><a class="btn cg" href="https://wa.me/37441299993">WhatsApp · +374 41 29 99 93</a><a class="btn co" href="tel:+37441299993">Call · +374 41 29 99 93</a><a class="btn co" href="mailto:norhayelipodcast@gmail.com">norhayelipodcast@gmail.com</a></div></div>
-</div></section>
-
-<style>
-.wine{background:var(--wine);color:#f7eadf}.wine h2{color:var(--gold2)}
-.sup{max-width:820px}
-.sup img{width:220px;border-radius:16px}
-.rows{display:grid;gap:10px;margin:18px 0}
-.rows div{border:1px solid rgba(227,201,138,.5);border-radius:14px;padding:10px 16px}
-.rows small{display:block;color:var(--gold2)}.rows b{font-size:21px;letter-spacing:.5px;overflow-wrap:anywhere}
-@media(max-width:700px){.sup{grid-template-columns:1fr}}
-</style>
-<section class="band wine" id="support"><div class="wrap sup">
-<div><h2>Support the podcast</h2><p>Your support helps us bring new guests and new episodes. You can use the details below.</p>
-<div class="rows"><div><small>Idram ID</small><b>670206560</b></div><div><small>Card</small><b>4355 0339 2191 4580</b></div><div><small>Account</small><b>220465074429000</b></div></div>
-<p style="color:var(--gold2)">These are the only official details. Thank you!</p></div>
-</div></section>
-
-<style>
-dl.contact{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:12px 24px;margin:0 0 24px}
-dl.contact dt{color:var(--muted)}dl.contact dd{margin:0}
-@media(max-width:600px){dl.contact{grid-template-columns:1fr;gap:2px}dl.contact dd{margin-bottom:12px}}
-footer{text-align:center;color:var(--muted);font-size:14px;padding:30px 18px;border-top:1px solid var(--line)}
-</style>
-<section class="band" id="contact"><div class="wrap">
-<h2>Contact</h2>
-<dl class="contact">
-<dt>Phone / WhatsApp</dt><dd><a href="tel:+37441299993">+374 41 29 99 93</a> · <a href="https://wa.me/37441299993">WhatsApp</a></dd>
-<dt>Mariam Gharibyan (hairdresser)</dt><dd><a href="https://www.instagram.com/hairpro.mariam/">Instagram @hairpro.mariam</a></dd>
-<dt>Nor Hayeli podcast</dt><dd><a href="https://www.instagram.com/nor.hayeli/">Instagram @nor.hayeli</a> · <a href="https://www.youtube.com/@Podcast_norhayeli">YouTube</a> · <a href="https://www.tiktok.com/@nor.hayeli">TikTok</a></dd>
-<dt>Email (podcast)</dt><dd><a href="mailto:norhayelipodcast@gmail.com">norhayelipodcast@gmail.com</a></dd>
-<dt>Address</dt><dd>9A Parpetsi St, Yerevan, Armenia</dd>
-</dl>
-<div class="btns"><a class="btn g" href="https://wa.me/37441299993">WhatsApp · +374 41 29 99 93</a><a class="btn o" href="tel:+37441299993">Call · +374 41 29 99 93</a></div>
-</div></section>
-</main>
-<footer>© 2026 Mariam Gharibyan · Nor Hayeli</footer>
+<section class="contact" id="contact"><div class="wrap">
+<span class="label" style="color:var(--nh-gold)">CONTACT</span>
+<h2 class="h2">Contact</h2>
+<div class="grid">
+<div><small>MARIAM GHARIBYAN</small><p><a href="https://wa.me/37441299993">WhatsApp · +374 41 29 99 93</a></p><p><a href="tel:+37441299993">Call</a></p><p><a href="https://www.instagram.com/hairpro.mariam/">Instagram · @hairpro.mariam</a></p></div>
+<div><small>NOR HAYELI BEAUTY</small><p><a href="https://www.instagram.com/express_chic/">Express Chic</a> salon</p><p>9A Ghazar Parpetsi St, Yerevan</p></div>
+<div><small>NOR HAYELI PODCAST</small><p><a href="mailto:norhayelipodcast@gmail.com">norhayelipodcast@gmail.com</a></p><p><a href="https://www.youtube.com/@Podcast_norhayeli">YouTube</a> · <a href="https://www.instagram.com/nor.hayeli/">Instagram</a> · <a href="https://www.tiktok.com/@nor.hayeli">TikTok</a></p></div>
+</div></div></section>
+<footer style="text-align:center;padding:30px 20px;color:rgba(243,237,226,.6);font-size:14px;letter-spacing:.2em;font-family:var(--f-brand)">NOR HAYELI · MARIAM GHARIBYAN</footer>
 </body>
 </html>
