@@ -60,21 +60,21 @@
 Nor Hayeli is the first beauty industry podcast in Armenia. An original podcast by hairstylist Mariam Gharibyan about beauty professionals — honest conversations about their path, challenges and successes.
 
 ## Episodes
-- EP1: Mariam introduces the podcast and talks about a woman's real path. — https://norhayelipodcast.github.io/episodes/ep1.html — YouTube: https://www.youtube.com/watch?v=9k39qkdwJac
-- EP2: hairstylist Ella Ghazaryan, founder of Ghazaryants Beauty Art. — https://norhayelipodcast.github.io/episodes/ep2.html — YouTube: https://www.youtube.com/watch?v=BMFhvFwlZ9Y
-- EP3: hairstylist Silvi Arshakyan, owner of Beauty Salon SilviE. — https://norhayelipodcast.github.io/episodes/ep3.html — YouTube: https://www.youtube.com/watch?v=VxWi_43av-I
-- EP4: barber Aram Avetisyan. — https://norhayelipodcast.github.io/episodes/ep4.html — YouTube: https://www.youtube.com/watch?v=n77SU6C9WcA
-- EP5: nail artist Karina Petrosyan, 2021 world champion and international judge. — https://norhayelipodcast.github.io/episodes/ep5.html — YouTube: https://www.youtube.com/watch?v=1I2t9y3aYag
-- EP6: hairstylist Joe Ghazarian, Schwarzkopf Professional trainer-technologist. — https://norhayelipodcast.github.io/episodes/ep6.html — YouTube: https://www.youtube.com/watch?v=-0DA6yghctc
-- EP7: cosmetologist Hasmik Mejlumyan. — https://norhayelipodcast.github.io/episodes/ep7.html — YouTube: https://www.youtube.com/watch?v=3JX_OVbXXQQ
-- EP8: hairstylist Koko Kalayjyan, founder of Koko Kalayjyan Beauty & Care salons. — https://norhayelipodcast.github.io/episodes/ep8.html — YouTube: https://www.youtube.com/watch?v=H9Ea8F5yXRA
-- EP9: doctor Lilit Petrosyan (pediatric ENT and aesthetic medicine). — https://norhayelipodcast.github.io/episodes/ep9.html — YouTube: https://www.youtube.com/watch?v=TOWmZCUIk08
-- EP10: psychotherapist and art therapist Naira Vanyan. — https://norhayelipodcast.github.io/episodes/ep10.html — YouTube: https://www.youtube.com/watch?v=nNN32HgEtp0
-- EP11: colorist and hair color educator Hasmik (Hasik) Sargsyan. — https://norhayelipodcast.github.io/episodes/ep11.html — YouTube: https://www.youtube.com/watch?v=hisJ3eM7Ocw
-- EP12: etiquette and protocol consultant Hasmik Khachatryan. — https://norhayelipodcast.github.io/episodes/ep12.html — YouTube: https://www.youtube.com/watch?v=HJORYjuZWXY
+- EP1: Mariam introduces the podcast and talks about a woman's real path. — https://norhayeli.com/episodes/ep1.html — YouTube: https://www.youtube.com/watch?v=9k39qkdwJac
+- EP2: hairstylist Ella Ghazaryan, founder of Ghazaryants Beauty Art. — https://norhayeli.com/episodes/ep2.html — YouTube: https://www.youtube.com/watch?v=BMFhvFwlZ9Y
+- EP3: hairstylist Silvi Arshakyan, owner of Beauty Salon SilviE. — https://norhayeli.com/episodes/ep3.html — YouTube: https://www.youtube.com/watch?v=VxWi_43av-I
+- EP4: barber Aram Avetisyan. — https://norhayeli.com/episodes/ep4.html — YouTube: https://www.youtube.com/watch?v=n77SU6C9WcA
+- EP5: nail artist Karina Petrosyan, 2021 world champion and international judge. — https://norhayeli.com/episodes/ep5.html — YouTube: https://www.youtube.com/watch?v=1I2t9y3aYag
+- EP6: hairstylist Joe Ghazarian, Schwarzkopf Professional trainer-technologist. — https://norhayeli.com/episodes/ep6.html — YouTube: https://www.youtube.com/watch?v=-0DA6yghctc
+- EP7: cosmetologist Hasmik Mejlumyan. — https://norhayeli.com/episodes/ep7.html — YouTube: https://www.youtube.com/watch?v=3JX_OVbXXQQ
+- EP8: hairstylist Koko Kalayjyan, founder of Koko Kalayjyan Beauty & Care salons. — https://norhayeli.com/episodes/ep8.html — YouTube: https://www.youtube.com/watch?v=H9Ea8F5yXRA
+- EP9: doctor Lilit Petrosyan (pediatric ENT and aesthetic medicine). — https://norhayeli.com/episodes/ep9.html — YouTube: https://www.youtube.com/watch?v=TOWmZCUIk08
+- EP10: psychotherapist and art therapist Naira Vanyan. — https://norhayeli.com/episodes/ep10.html — YouTube: https://www.youtube.com/watch?v=nNN32HgEtp0
+- EP11: colorist and hair color educator Hasmik (Hasik) Sargsyan. — https://norhayeli.com/episodes/ep11.html — YouTube: https://www.youtube.com/watch?v=hisJ3eM7Ocw
+- EP12: etiquette and protocol consultant Hasmik Khachatryan. — https://norhayeli.com/episodes/ep12.html — YouTube: https://www.youtube.com/watch?v=HJORYjuZWXY
 
 ## Brand pages
-- NOR HAYELI home: https://norhayelipodcast.github.io/
-- NOR HAYELI BEAUTY (services, prices, portfolio): https://norhayelipodcast.github.io/beauty/
-- About Mariam Gharibyan: https://norhayelipodcast.github.io/mariam/
-- Podcast episodes: https://norhayelipodcast.github.io/episodes/
+- NOR HAYELI home: https://norhayeli.com/
+- NOR HAYELI BEAUTY (services, prices, portfolio): https://norhayeli.com/beauty/
+- About Mariam Gharibyan: https://norhayeli.com/mariam/
+- Podcast episodes: https://norhayeli.com/episodes/
